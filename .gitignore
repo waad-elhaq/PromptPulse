@@ -1,12 +1,7 @@
-# Maven build outputs
 **/target/
-
-# IDE
 **/.idea/
 **/.vscode/
 *.iml
-
-# Local files
 *.log
 .env
 TP3.pdf
