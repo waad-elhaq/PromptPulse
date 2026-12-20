@@ -1,9 +1,0 @@
-**/target/
-**/.idea/
-**/.vscode/
-*.iml
-*.log
-.env
-TP3.pdf
-RapportTp3WebTechnologies.docx
-RapportTp3WebTechnologies.pdf
